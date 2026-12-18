@@ -22,8 +22,8 @@ Formerly, we compared:
 
 # Results
 
-Name | Overhead (release) | Build (debug) | Parse (release) | Memory Usage (release) | Downloads | Version
------|--------------------|---------------|-----------------|------------------------|-----------|--------
+Name | Overhead (release) | Build (debug) | Parse (release) | Memory Overhead (release) | Downloads | Version
+-----|--------------------|---------------|-----------------|---------------------------|-----------|--------
 null | 0 KiB | 164ms | 2ms | 0B | - | -
 grmtools | 2,612 KiB | 10s | 182ms | 36MiB | ![Download count](https://img.shields.io/crates/dr/cfgrammar) | v0.14.1
 chumsky | 161 KiB | 5s | 47ms | 16MiB | ![Download count](https://img.shields.io/crates/dr/chumsky) | v0.12.0

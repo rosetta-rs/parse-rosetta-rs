@@ -28,10 +28,10 @@ def main():
     )
 
     print(
-        "Name | Overhead (release) | Build (debug) | Parse (release) | Memory Usage (release) | Downloads | Version"
+        "Name | Overhead (release) | Build (debug) | Parse (release) | Memory Overhead (release) | Downloads | Version"
     )
     print(
-        "-----|--------------------|---------------|-----------------|------------------------|-----------|--------"
+        "-----|--------------------|---------------|-----------------|---------------------------|-----------|--------"
     )
     for case in cases:
         if case["name"] != "null":
